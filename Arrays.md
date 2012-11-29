@@ -10,6 +10,7 @@ func int main
   arr:100 = 10;
   #Arrays are dynamic by default
   #Values from 2 to 99 are initialized to 0 by default
-
+  int x = 3;
+  arr:(1+x) = 20;
 end
 ```
