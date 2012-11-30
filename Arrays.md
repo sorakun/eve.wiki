@@ -30,5 +30,6 @@ end
 ```
 in C this should be translate into something like
 ```cpp
-assign_array(arr, ...)
+assign_array(arr, index, size)
 ```
+Wheere "arr" is the array, index is the index to manipulate and "size" is the total size of the array. The problem here is how i should create the size of the array? is it a variable that define or defined by the programmer and I should allow the link between the array and the size.
