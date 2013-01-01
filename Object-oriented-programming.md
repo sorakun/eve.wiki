@@ -1,8 +1,11 @@
 _Structs acts just like classes with no methodes. That's why structs can be created via keyword "class"._
 
-Eve provide a high level object programming feature.
-However eve does not aim to limit classes accessibility like C++ does (using public, private and protected). 
-Example:
+Eve provide basic object programming features.
+* Currently Eve does not support constructors and destructors.
+* Encapsulation is being implemented.
+* Inheritance is being implemented.
+Classes can be created using `class` keyword.
+
 ```cpp
 import io, types;
 
@@ -11,7 +14,7 @@ class Player
    int level;
    
    proc Show
-      printf("Player: %s is level %d.\n", (^self).name, (^self).level);
+      printf("Player: %s is level %d.\n", self->name, self->level);
    end
 end
 
@@ -20,7 +23,36 @@ func int main
    p1.name = "King";
    p1.level = 3;
    p1.Show;
-
    return 0;
+end
+```
+Eve also comes with a new feature called **Key**.
+A key is a variables that belongs to a class, and can be assigned directly without need to access it using the `.`/`->`:
+
+```cpp
+import io, types;
+
+class Int
+   key int value;
+   func int abs
+     if self->value >= 0 then
+        return self->value;
+     else
+        return - self->value;
+     end
+   end
+
+   proc show
+      printf("%d\n", self->value);
+   end
+end
+
+func int main
+  Int x = -3;
+  Int y = x.abs;
+  x.show;
+  y.show;
+end
+
 end
 ```
