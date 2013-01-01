@@ -53,6 +53,4 @@ func int main
   x.show;
   y.show;
 end
-
-end
 ```
