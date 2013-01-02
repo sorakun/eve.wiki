@@ -23,3 +23,4 @@ Eve is a general purpose programming language, inspired by the new modern high l
 * [Object oriented programming](https://github.com/sorakun/Eve/wiki/Object-oriented-programming)
 * [Dynamic memory allocation](https://github.com/sorakun/Eve/wiki/Dynamic-memory-allocation)
 * [C Comptability](https://github.com/sorakun/Eve/wiki/C-compatibility)
+* [Compiler flags](https://github.com/sorakun/Eve/wiki/Compiler-flags)
