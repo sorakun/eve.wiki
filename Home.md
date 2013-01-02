@@ -7,7 +7,7 @@ func int main
   return 0;
 end
 ```
-```bash
+```
 $./eve -r hello_world.eve
 #or
 $./eve -c hello_world.eve
