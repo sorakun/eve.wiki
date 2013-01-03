@@ -30,3 +30,6 @@ $ make install
 $ sudo make install
 ```
 Eve is ready, just build the project using the code blocks project.
+
+Notice: 
+As far as i tried to build Eve on linux, the application crashes several times, due to something wrong within memory allocation use.
