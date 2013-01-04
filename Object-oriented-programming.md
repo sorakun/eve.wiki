@@ -54,3 +54,20 @@ func int main
   y.show;
 end
 ```
+Also it's possible to separate method's header and body, just like with normal functions/procedure: 
+```cpp
+import io, types;
+
+class Console
+   proc Print(str x);
+end
+
+proc Console.Print(str x)
+   printf("%s\n", x);
+end
+
+func int main
+  Console C;
+  C.Print("Hello, World!");
+end
+```
