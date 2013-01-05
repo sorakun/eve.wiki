@@ -3,18 +3,19 @@ Since Eve compiles to C, it's possible to use C functions from Eve.
 This is how it works:
 
 ```cpp
-cdef proc printf from stdio;
+import types;
+cdef proc printf(str format, ...) from stdio;
 
 func int main
    printf("Hello, world!\n");
 end
 ```
-Simply, by using the keyword ```cdef``` and then the procedure or the function declaration, with no parameters. The keyword ```from``` will let the compiler know the source file of the imported function. It's optional in other statements, in which the imported module belongs to a same file, from which another module was already imported.
+Simply, by using the keyword ```cdef``` and then the procedure or the function declaration, with the desired paramters. For unlimited/undefined paramters simple type `...`. The keyword ```from``` will let the compiler know the source file of the imported function. It's optional in other statements, in which the imported module belongs to a same file, from which another module was already imported.
 Eve does not do any type checking imported C functions, this means that it's safer if you make more control on the functions parameter's by redefining them in Eve.
 Here is an example
 
 ```cpp
-cdef proc scanf from stdio;
+cdef proc scanf(str format, ...) from stdio;
 
 func int getInt
   int x;
