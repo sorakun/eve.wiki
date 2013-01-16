@@ -14,6 +14,7 @@ $./eve -c hello_world.eve
 $./hello_world
 ```
 Eve is a general purpose programming language, inspired by the new modern high level languages, Eve comes with new features for rapid development.
+The project is still under development, and we are aiming to create a rich language with amazing features.
 
 ***
 ### Getting started:
