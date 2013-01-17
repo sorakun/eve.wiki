@@ -19,7 +19,7 @@ end
 ```
 * `property`, `read` and `write` keyword. 
 Classes can contain properties as part of their fields list. A property acts like a normal field, i.e. its value can be retrieved or set, but it allows to redirect the access of the field through functions and procedures. They provide a means to associate an action with an assignment of or a reading from a class ’field’. This allows e.g. checking that a value is valid when assigning, or, when reading, it allows to construct the value on the fly. Moreover, properties can be read-only or write only.
-
+```cpp
 class tPlayer
    func int getLevel;
    proc setLevel(int lvl);
@@ -47,7 +47,7 @@ func int main
    #Will print an error.
    return 0;
 end
-
+```
 * `use .. as ` keyword.
 Same as `with .. do` in Pascal.
 It allows the programmer to replace a long variable name with a shorter one.
