@@ -19,7 +19,7 @@ class tPlayer
 end
 ```
 
-* `use .. as .. do` keyword.
+* `use .. as ` keyword.
 Same as `with .. do` in Pascal.
 It allows the programmer to replace a long variable name with a shorter one.
 ```cpp
