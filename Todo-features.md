@@ -23,7 +23,6 @@ Classes can contain properties as part of their fields list. A property acts lik
 class tPlayer
    func int getLevel;
    proc setLevel(int lvl);
-
    property Level read getLevel write setLevel;
 end
 
@@ -42,7 +41,7 @@ end
 func int main
    tPlayer npc;
    npc.Level = 3;
-   #same as npc.setLevel(-3), which means
+   #same as npc.setLevel(3), which means
    npc.Level = -1;
    #Will print an error.
    return 0;
