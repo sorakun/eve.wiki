@@ -8,9 +8,9 @@ func int main
 end
 ```
 ```
-$./eve -r hello_world.eve
+$eve -r hello_world.eve
 #or
-$./eve -c hello_world.eve
+$eve -c hello_world.eve
 $./hello_world
 ```
 Eve is a general purpose programming language, inspired by the new modern high level languages, Eve comes with new features for rapid development.
