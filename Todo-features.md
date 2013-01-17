@@ -20,6 +20,20 @@ func int main
 end
 ```
 
+* Encapsulation.
+Functions and variables can be either public or private. Any class that extends another one, have full access to its properties. 
+```cpp
+class tPlayer
+    public int Level;
+    private tSkill Skills;
+    ...
+end
+
+func int main
+   tPlayer P1 = new;
+end
+           
+
 * `property`, `read` and `write` keywords. 
 Classes can contain properties as part of their fields list. A property acts like a normal field, i.e. its value can be retrieved or set, but it allows to redirect the access of the field through functions and procedures. They provide a means to associate an action with an assignment of or a reading from a class ’field’. This allows e.g. checking that a value is valid when assigning, or, when reading, it allows to construct the value on the fly. Moreover, properties can be read-only or write only.
 ```cpp
