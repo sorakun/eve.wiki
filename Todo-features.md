@@ -5,19 +5,22 @@ This page contains all the features that Eve aims to support.
 class tPlayer
     str name;
     int level;
-    Date joinDate;
-    
-    func bool __init__(str n, int l, Date d)        
+    func bool __init__(str n, int l)        
         if (name = strdup(n)) == NULL then
              return false;    
         end
         level = l;
-        joinDate = d;  
         return true;
     end
 end
+
+func int main
+   tPlayer P1 = new("Gamer002", 99);
+   return 0;
+end
 ```
-* `property`, `read` and `write` keyword. 
+
+* `property`, `read` and `write` keywords. 
 Classes can contain properties as part of their fields list. A property acts like a normal field, i.e. its value can be retrieved or set, but it allows to redirect the access of the field through functions and procedures. They provide a means to associate an action with an assignment of or a reading from a class ’field’. This allows e.g. checking that a value is valid when assigning, or, when reading, it allows to construct the value on the fly. Moreover, properties can be read-only or write only.
 ```cpp
 class tPlayer
@@ -47,6 +50,34 @@ func int main
    return 0;
 end
 ```
+
+* Class extending (Inheritance)
+In eve, Inheritance is class extending. A Class can extending one or many other classes, having the same properties and method of what it extends.
+```cpp
+class tAnimal
+   str name;
+   int weight;
+   virtual proc say;
+end
+
+class tDog extends tAnimal
+    proc say
+       printf("Hou!\n");
+    end
+end
+
+class tCat extends tAnimal
+    proc say
+       printf("Meow!\n");
+    end
+end
+
+class tFish extends tAnimal
+    disabled proc say;
+end
+```
+Creating a virtual function will make the entire class abstract. Virtual functions can not be ignored, they should be either implemented, or dropped. This is an example in which animals can have sound, and others can't. So we can not force the `tFish` class to have a sound, that's why we disable the `say` method.
+
 * `use .. as ` keyword.
 Same as `with .. do` in Pascal.
 It allows the programmer to replace a long variable name with a shorter one.
