@@ -12,14 +12,18 @@ class tPlayer
         level = l;
         return true;
     end
+    proc Delete
+        free(name);
+    end
 end
 
 func int main
    tPlayer P1 = new("Gamer002", 99);
+   P1.Delete;
    return 0;
 end
 ```
-
+Constructors' must be `__init__`. If no method is defined with such name, the compiler will auto generate one, to comply with the `new` keyword, which is a function that requires the same parameters as the constructor. Destructors' name is usually `Delete` but it's up to the programmer, as the compiler does not destroy the instances automatically, the programmer should do that after he finishes using the instances.
 * Encapsulation.
 Functions and variables can be either public or private. Any class that extends another one, have full access to its properties. 
 ```cpp
