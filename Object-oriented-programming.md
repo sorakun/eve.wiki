@@ -71,3 +71,34 @@ func int main
   C.Print("Hello, World!");
 end
 ```
+
+* `property`, `read` and `write` keywords. 
+Classes can contain properties as part of their fields list. A property acts like a normal field, i.e. its value can be retrieved or set, but it allows to redirect the access of the field through functions and procedures. They provide a means to associate an action with an assignment of or a reading from a class ’field’. This allows e.g. checking that a value is valid when assigning, or, when reading, it allows to construct the value on the fly. Moreover, properties can be read-only or write only.
+```cpp
+class tPlayer
+   func int getLevel;
+   proc setLevel(int lvl);
+   property Level read getLevel write setLevel;
+end
+
+func int tPlayer.getLevel
+   return self->Level;
+end
+
+proc tPlayer.setLevel(int lvl)
+   if lvl > 0 then
+      self->Level = lvl;
+   else
+      printf("Error!\n");
+   end
+end
+
+func int main
+   tPlayer npc;
+   npc.Level = 3;
+   #same as npc.setLevel(3), which means
+   npc.Level = -1;
+   #Will print an error.
+   return 0;
+end
+```
