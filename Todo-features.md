@@ -1,30 +1,5 @@
 This page contains all the features that Eve aims to support.
 
-* OOP Constructors. Constructors can be functions or procedures, for example, if a class contains dynamic variables, that should be allocated, but not enough memory space, it will return false or 0:
-```cpp
-class tPlayer
-    str name;
-    int level;
-    func bool __init__(str n, int l)        
-        if (name = strdup(n)) == NULL then
-             return false;    
-        end
-        level = l;
-        return true;
-    end
-    proc Delete
-        free(name);
-    end
-end
-
-func int main
-   tPlayer P1 = new("Gamer002", 99);
-   P1.Delete;
-   return 0;
-end
-```
-Constructors' name must be `__init__`. If no method is defined with such name, the compiler will auto generate one, to comply with the `new` keyword, which is a function that requires the same parameters as the constructor. The generated constructor (called default constructor) does nothing at all. Destructors' name is usually `Delete` but it's up to the programmer, as the compiler does not destroy the instances automatically, the programmer should do that after he finishes using the instances.
-
 * Class extending (Inheritance)
 In eve, Inheritance is class extending. A Class can extending one or many other classes, having the same properties and method of what it extends.
 ```cpp
