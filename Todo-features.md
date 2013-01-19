@@ -68,3 +68,18 @@ This will avoid you from writing
   (myBigTable:30).getValue(0).Set(3);
   (myBigTable:30).getValue(0).Update;
 ```
+
+* `when` satement:
+```cpp
+when
+  myValue == 1 do
+    printf("myvalue = 1.\n");
+  end
+  myValue == 2 do
+    printf("myvalue = 2.\n");
+  end
+  myValue == 3 do
+    printf("myvalue = 3.\n");
+  end
+end
+```
