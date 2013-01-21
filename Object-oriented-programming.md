@@ -1,9 +1,6 @@
 _Structs acts just like classes with no methodes. That's why structs can be created via keyword "class"._
 
-Eve provide basic object programming features.
-* Currently Eve does not support constructors and destructors.
-* Encapsulation is being implemented.
-* Inheritance is being implemented.
+Eve does not force programmers to create constructors, but in any team the programmer can do that. As a compromise, the constructor's name is always `Create`.
 
 Classes can be created using `class` keyword.
 
