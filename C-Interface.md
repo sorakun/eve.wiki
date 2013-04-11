@@ -1,6 +1,6 @@
 ### Calling C functions from Eve.
-Since Eve compiles to C, it's possible to use C functions from Eve, this is made in order to reuse C libraries in Eve, without the need to rewrite them from scratch.
-
+One of the very important features in Eve, is the fact that it can use existing C code and libraries.
+On the other hand, this does not grant full control over C functions. That's why it is recommended to write a set of functions and procedures that control and checks data types before passing them to C functions.
 ***
 
 ```cpp
@@ -37,7 +37,7 @@ func int myfunc(int x)
   return mycfunc(x);
 end
 ```
-`cimport` can import C files, DLLs and Object files.
+`cimport` can import C files or libraries.
 There is an important thing that we need to mention, which is that Eve type checking system is more stronger than C, which means it wont allow you to use the C `malloc` style, and eve does not support casts. There are some data types that Eve does not support by default, such as the C `FILE*`. In such case we will import that data type from C, and use it in Eve:
 ```cpp
 ctype FILE;
