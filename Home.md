@@ -1,4 +1,4 @@
-# Welcome to the Eve wiki!
+# Welcome to Eve wiki!
 ```cpp
 import io;
 
@@ -13,5 +13,16 @@ $eve -r hello_world.eve
 $eve -c hello_world.eve
 $./hello_world
 ```
-Eve is a general purpose programming language, inspired by the new modern high level languages, Eve comes with new features for rapid development.
-The project is still under development, and we are aiming to create a rich language with amazing features.
+Eve is a _general purpose_ programming language, inspired by the new modern languages.
+Eve compiles to C first, which allow the programmer to benefit from existing C libraries and APIs to get his tasks done.
+Eve implements the following features:
+* Procedural (Imperative)
+* Object Oriented Programming (Not purely).
+* Exception handling.
+* Memory allocation.
+* Static typing.
+* The language itself is safe, while interfacing with C is not!
+* Integrated memory manager.
+* A Run-time type information system (RTTI).
+* Cross platform
+* Free and open source!
