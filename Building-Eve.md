@@ -58,7 +58,7 @@ Then press "Environment Variables".
 
 In the bottom container, look for variable called "PATH". Once you find it, press edit, you should not erase which is present there, we will just add new ones, and the separator is the ";" character (without quotes). So paste there the directory of both CMAKE (usually "C:\Program Files (x86)\CMake 2.8\bin" depends on your version/OS) make (usually "C:\Program Files (x86)\GnuWin32\bin") and mingw (Usually "C:\MinGW\bin"). 
 
-Once all done, extract the TCC source code, there is a directory called "win32" containing a windows command file that will automatically compile tcc for windows. Once done, a sub directory will be created. It contain "libtcc.a" copy that file and paste it where the you extracted the Eve source code (in src\ directory). Now you are ready to compile eve, simply cd in eve extracted dir and:
+Once all done, extract the TCC source code, there is a directory called "win32" containing a windows command file that will automatically compile tcc for windows. Once done, a sub directory will be created. It contain "libtcc.a" copy that file and paste it where the you extracted the Eve source code (in src\ directory), for the rest if the files we need them to be under the directory "src\build\runtime_lib", if it does not exist, create it. Now you are ready to compile eve, simply cd in eve extracted dir and:
 ```bash
 > cd src
 > mkdir build
