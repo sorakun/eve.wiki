@@ -54,7 +54,7 @@ func int Player.getLevel
    return self.level;
 end
 
-proc setLevel(int level)
+proc Player.setLevel(int level)
    if level > 0 then
       printf("Something went wrong!\n");
    else
