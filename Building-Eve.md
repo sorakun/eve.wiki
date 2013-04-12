@@ -49,6 +49,7 @@ Press Start then left right on "Computer", and select "Properties".
 ![http://sorakun.kegtux.org/UPLOADS/step001.png](http://sorakun.kegtux.org/UPLOADS/step001.png)
 
 Right after, in the left menu select "Advanced system settings". You should get such a window:
+
 ![http://sorakun.kegtux.org/UPLOADS/step002.png](http://sorakun.kegtux.org/UPLOADS/step002.png)
 
 Then press "Environment Variables".
