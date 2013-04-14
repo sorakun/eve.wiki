@@ -1,4 +1,5 @@
 # Welcome to Eve wiki!
+Hello, world!
 ```cpp
 import io;
 
@@ -7,6 +8,7 @@ func int main
   return 0;
 end
 ```
+and then
 ```bash
 $eve -r hello_world.eve
 #or
