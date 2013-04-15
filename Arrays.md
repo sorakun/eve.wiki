@@ -45,6 +45,10 @@ end
 ### Assignment
 Arrays can be assigned using brackets:
 ```cpp
-int [] a = [1 2 3 5 6 1];
+int [] a = [1, 2, 3, 5, 6, 1];
 ```
-And, yes, without commas, space is the default separator and you can separate them with as much spaces as you want.
+Comma is the separator.
+In case of array of array, it's recursive:
+```cpp
+int [][] a = [[1, 2], [3, 5], [6, 1]];
+```
