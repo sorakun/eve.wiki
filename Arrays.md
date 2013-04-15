@@ -11,10 +11,14 @@ Once the type has been defined, the programmer can use it to define variables.
 ```cpp
 func int main
    tab arr;
+   # Or simply
+   int [] a;
+   # Or a static array
+   int [100] y;
 end
 ```
-### Exteding arrays
-Eve supports only dynamic arrays. So even statically defined arrays (todo) can be extended as well. All this can be done using `setLength` procedure.
+### Extending arrays
+Eve supports only dynamic arrays. So even statically defined arrays can be extended as well. All this can be done using `setLength` procedure.
 
 prototype:
 
@@ -38,3 +42,9 @@ func int main
    end
 end
 ```
+### Assignment
+Arrays can be assigned using brackets:
+```cpp
+int [] a = [1 2 3 5 6 1];
+```
+And, yes, without commas, space is the default separator and you can separate them with as much spaces as you want.
