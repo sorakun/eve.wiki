@@ -47,7 +47,7 @@ Arrays can be assigned using brackets:
 ```cpp
 int [] a = [1, 2, 3, 5, 6, 1];
 ```
-Comma is the separator.
+Comma `,` is the separator.
 In case of array of array, it's recursive:
 ```cpp
 int [][] a = [[1, 2], [3, 5], [6, 1]];
