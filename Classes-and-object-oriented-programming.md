@@ -187,6 +187,7 @@ class Bar
       self.A = new Foo;
       self.z = new String("");
    end
+end
 ```
 Assignment can be done like the following:
 ```cpp
