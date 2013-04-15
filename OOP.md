@@ -117,3 +117,42 @@ func int main
    end
 end
 ```
+### Static members
+A class can hold one or many static members or functions. They are both defined using `static` keyword. A static variable, is always the same on all instances of the class (or from the class it self). While a static method, can only manipulate other static methods or static members. Static methods/variables can be called from any instance of the class or from the class itself and it does the same thing. Static variables are to be initialized right away.
+
+```
+class Example
+   static int v = 0;
+   func Example init
+      v = v + 1;
+   end
+
+   func static int getV
+      return v;
+   end
+end
+```
+
+In this example, the static variable `v` represents the number of the instances of the class `Example`, because each time we create a new one, it will be incremented within the constructor.
+
+### Packages
+In eve, packages is just like a class, but all of its methods and variables are static. In other words, if you want to group a set of methods/variables within the same structure, a class wont be good enough, because you will need to make everything static, but inside a package, everything is static, so there is no need to mention the static keyword. An the package can also have its own data types. The package's utility is to help programmers group their libraries inside packages, so that once multiple libraries are used within the same application, the programmer wont face variables, methods or types within the same name. In other words, if the programmer is about to create a library, he will create a package and assemble everything there.
+
+Example:
+```java
+package System
+   proc print(String msg)
+      printf("%s", msg.string);
+   end
+
+   proc println(String msg)
+      printf("%s\n", msg.string);
+   ned
+
+   # Etc..
+end
+
+func int main
+   System.println("Good bye cruel world.");
+end
+```
