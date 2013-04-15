@@ -153,6 +153,6 @@ package System
 end
 
 func int main
-   System.println("Good bye cruel world.");
+   System.println(new String("Good bye cruel world."));
 end
 ```
