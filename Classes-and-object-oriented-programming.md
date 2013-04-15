@@ -156,3 +156,40 @@ func int main
    System.println(new String("Good bye cruel world."));
 end
 ```
+
+### Assignment
+Classes, can be assigned with values directly, using `{}` brackets, as the following example demonstrates:
+Consider the following class:
+```cpp
+class Foo
+   int a; 
+   float b;
+   String c;
+end
+```
+You can assign it values, like the following
+```cpp
+Foo A = new Foo;
+A = {Foo 13, 3.142, new String("Good bye cruel world.\n")};
+```
+And the first opened bracket must contain the type of the class in which the bracket value will be assigned.
+You can also select few field to be assigned, and leave the other by default:
+```cpp
+Foo B = new Foo;
+B = {Foo ?a 13, ?b 3.142};
+```
+Using the same previous class, assignment can be recursive, consider the following class:
+```cpp
+class Bar
+   Foo A;
+   String z;
+   func Bar init
+      self.A = new Foo;
+      self.z = new String("");
+   end
+```
+Assignment can be done like the following:
+```cpp
+Bar B = new Bar;
+B = {Bar {Foo 13, 3.14, new String("Good bye cruel world.\n")}, new String("Forewell.\n")};
+```
