@@ -135,28 +135,6 @@ end
 
 In this example, the static variable `v` represents the number of the instances of the class `Example`, because each time we create a new one, it will be incremented within the constructor.
 
-### Packages
-In eve, packages is just like a class, but all of its methods and variables are static. In other words, if you want to group a set of methods/variables within the same structure, a class wont be good enough, because you will need to make everything static, but inside a package, everything is static, so there is no need to mention the static keyword. An the package can also have its own data types. The package's utility is to help programmers group their libraries inside packages, so that once multiple libraries are used within the same application, the programmer wont face variables, methods or types within the same name. In other words, if the programmer is about to create a library, he will create a package and assemble everything there.
-
-Example:
-```java
-package System
-   proc print(String msg)
-      printf("%s", msg.string);
-   end
-
-   proc println(String msg)
-      printf("%s\n", msg.string);
-   ned
-
-   # Etc..
-end
-
-func int main
-   System.println(new String("Good bye cruel world."));
-end
-```
-
 ### Assignment
 Classes, can be assigned with values directly, using `{}` brackets, as the following example demonstrates:
 Consider the following class:
