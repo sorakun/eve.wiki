@@ -10,10 +10,10 @@ end
 ```
 and then
 ```bash
-$eve -r hello_world.eve
+$ eve -r hello_world.eve
 #or
-$eve -c hello_world.eve
-$./hello_world
+$ eve -c hello_world.eve
+$ ./hello_world
 ```
 Eve is a _general purpose_ programming language, inspired by the new modern languages.
 Eve compiles to C first, which allow the programmer to benefit from existing C libraries and APIs to get his tasks done.
